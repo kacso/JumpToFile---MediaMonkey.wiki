@@ -1,6 +1,11 @@
+# **Jump to file**
 Script for Media Monkey that simulates Winamp jump to file option
 
-How to use:
+# **Features**
+* Serach songs in: Entire Library, Now playing list, **Youtube** or any local playlist and play them
+* Queue songs
+
+# **How to use:**
 
 Press J to open JTF window.
     In dropdown window choose song list to search.
