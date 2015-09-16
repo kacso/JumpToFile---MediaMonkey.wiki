@@ -27,23 +27,23 @@ After song is downloaded, selected action will be performed.
 
 # **Shortcuts**
 Anywhere in Mediamonkey:
-J -> Open Jump to file window
-Q -> Open queue list
+* J -> Open Jump to file window
+* Q -> Open queue list
 
 In NowPlaying list:
-Alt + Q -> Add selected song in queue list
+* Alt + Q -> Add selected song in queue list
 
 In Jump to file window:
-Alt + Q -> Add selected song to queue list
-Alt + J -> Play selected song
-Alt + A -> Move selected song after current
-Alt + O -> Open queue list
-Alt + C -> Close Jump to file window
+* Alt + Q -> Add selected song to queue list
+* Alt + J -> Play selected song
+* Alt + A -> Move selected song after current
+* Alt + O -> Open queue list
+* Alt + C -> Close Jump to file window
 
 In Queue list window:
-Alt + O -> Open Jump to file window
-Alt + U -> Move selected song up in list
-Alt + D -> Move selected song down in list
-Alt + R -> Remove selected song from list
-Alt + A -> Remove all songs from list
-Alt + C -> Close Queue list window
+* Alt + O -> Open Jump to file window
+* Alt + U -> Move selected song up in list
+* Alt + D -> Move selected song down in list
+* Alt + R -> Remove selected song from list
+* Alt + A -> Remove all songs from list
+* Alt + C -> Close Queue list window
