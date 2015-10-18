@@ -23,7 +23,7 @@ Queue list (Play -> Queue list):
 Download song from Youtube:
 *     Open Jump to file window (Play -> Jump to file)
 *     In dropdown menu select Youtube
-*     Enter serach term in serach box
+*     Enter serach term or youtube link in serach box
 *     Choose action (Jump to file, Queue file or Move after current)
 *     After song is downloaded, selected action will be performed.
 
