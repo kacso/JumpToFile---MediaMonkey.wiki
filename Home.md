@@ -29,11 +29,9 @@ Download song from Youtube:
 
 
 # **Shortcuts**
-Anywhere in Mediamonkey:
+Anywhere in Mediamonkey (Can be configurable through MM Settings -> Jump To File):
 * J -> Open Jump to file window
 * Q -> Open queue list
-
-In NowPlaying list:
 * Alt + Q -> Add selected song in queue list
 
 In Jump to file window:
